@@ -329,6 +329,13 @@ const EMAILS = [
   "shopifyorders1875@freenet.de",
   "shopifyorders1875@freenet.de",
   "shopifyorders1875@freenet.de",
+  "shopifyorders1875@freenet.de",
+  "shopifyorders1875@freenet.de",
+  "shopifyorders1875@freenet.de",
+  "shopifyorders1875@freenet.de",
+  "shopifyorders1875@freenet.de",
+  "shopifyorders1875@freenet.de",
+  "shopifyorders1875@freenet.de",
   "shopifyorder1042@freenet.de"
 ];
 
