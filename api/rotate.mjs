@@ -381,11 +381,17 @@ const EMAILS = [
   "shopifyorders6917@freenet.de",
   "shopifyorders8397@freenet.de",
   "shopifyorders9251@freenet.de",
-  "shopifyorders9251@freenet.de",
-  "shopifyorders9251@freenet.de",
-  "shopifyorders9251@freenet.de",
-  "shopifyorders9251@freenet.de",
-  "shopifyorders9251@freenet.de",
+  "shopifyorders9052@freenet.de",
+  "shopifyorders4871@freenet.de",
+  "shopifyorders7596@freenet.de",
+  "shopifyorders3264@freenet.de",
+  "shopifyorders8912@freenet.de",
+  "shopifyorders5437@freenet.de",
+  "shopifyorders9768@freenet.de",
+  "shopifyorders4129@freenet.de",
+  "shopifyorders6853@freenet.de",
+  "shopifyorders6853@freenet.de",
+  "shopifyorders6853@freenet.de",
   "shopifyorder1042@freenet.de"
 ];
 
